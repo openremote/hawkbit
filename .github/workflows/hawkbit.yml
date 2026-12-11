@@ -117,7 +117,7 @@ jobs:
           cache-to: type=gha,mode=max,scope=hawkbit-amd64
 
       - name: Scan hawkbit Docker image
-        uses: anchore/scan-action@e1165082ffb1fe366ebaf02d8526e7c4989ea9d2 # v7.4.0
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
         id: anchore-scan
         with:
           image: ${{ steps.meta.outputs.primary_tag }}
