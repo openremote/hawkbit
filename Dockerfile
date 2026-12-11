@@ -1,7 +1,7 @@
 # ------------------------------------------------------------
 # Build our own hawkbit image with Java 21, and adding arm64 support.
 # ------------------------------------------------------------
-FROM registry.access.redhat.com/ubi10/openjdk-21-runtime:1.24-24
+FROM registry.access.redhat.com/ubi10/openjdk-21-runtime:1.24-25
 
 ARG GIT_COMMIT=unknown
 
